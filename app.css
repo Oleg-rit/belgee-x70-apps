@@ -235,3 +235,26 @@ dialog img{max-width:97vw;max-height:95vh;border-radius:6px}
   html{scroll-behavior:auto}
   *,*::before,*::after{transition-duration:.01ms!important;animation-duration:.01ms!important;animation-iteration-count:1!important}
 }
+
+/* 1.31: что нового, некоммерческий */
+.fresh{padding:clamp(70px,10vw,150px) var(--gut);background:var(--asphalt);color:var(--chalk)}
+.fresh .in{max-width:1240px;margin:0 auto}
+.fresh h2{font-size:clamp(44px,7vw,104px);text-wrap:balance}
+.fresh .lead{color:var(--dim);max-width:66ch;margin:14px 0 34px;font-size:18px}
+.fresh .cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,330px),1fr));gap:18px}
+.fresh .cards>div{min-width:0;border:1px solid var(--edge);border-top:4px solid var(--lamp);border-radius:12px;padding:18px 20px;background:var(--night)}
+.fresh h3{font:800 30px/1 var(--head);margin-bottom:8px;color:#fff}
+.fresh ul{padding-left:1.1em;color:var(--dim)}
+.fresh li{margin:7px 0}
+.fresh .known{margin-top:26px;color:var(--dim);max-width:74ch}
+.fresh .known summary{cursor:pointer;color:var(--chalk);font-weight:700}
+.free{max-width:780px;margin:46px auto 0;border:2px solid var(--lamp);border-radius:14px;padding:20px 22px;text-align:left}
+.free p{max-width:none;color:var(--chalk)}
+.free .qr{display:flex;flex-wrap:wrap;gap:22px;margin-top:16px}
+.free .qr a{display:flex;align-items:center;gap:12px;color:var(--chalk);text-decoration:none;font-size:15px}
+.free .qr img{width:110px;height:110px;background:#fff;padding:6px;border-radius:8px;image-rendering:pixelated}
+.hero>.news{display:flex;flex-wrap:wrap;align-items:center;gap:6px 12px;width:fit-content;max-width:100%;margin:0 auto clamp(22px,3vw,44px);justify-content:center;text-align:center;padding:10px 18px;border:2px solid var(--lamp);border-radius:999px;color:var(--chalk);text-decoration:none;background:rgba(255,194,51,.08);font-size:16px}
+.hero>.news b{color:var(--lamp);font:800 22px/1 var(--head);letter-spacing:.02em}
+.hero>.news span{color:var(--dim)}
+.hero>.news i{font-style:normal;color:var(--lamp);font-weight:700}
+.hero>.news:hover{background:rgba(255,194,51,.16)}
