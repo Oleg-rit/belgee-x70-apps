@@ -258,3 +258,15 @@ dialog img{max-width:97vw;max-height:95vh;border-radius:6px}
 .hero>.news span{color:var(--dim)}
 .hero>.news i{font-style:normal;color:var(--lamp);font-weight:700}
 .hero>.news:hover{background:rgba(255,194,51,.16)}
+.fresh .heed{max-width:66ch;margin:0 0 34px;padding:14px 18px;border-left:5px solid var(--lamp);background:var(--night);border-radius:0 10px 10px 0;font-size:18px}
+.fresh .heed b{color:var(--lamp)}
+.fresh .part{font-size:clamp(34px,4vw,50px);margin:46px 0 18px}
+.fresh .part small{font:400 18px/1.4 "Sofia Sans",sans-serif;color:var(--dim);letter-spacing:0;margin-left:8px;display:inline-block}
+.fresh .heed + .part{margin-top:0}
+.fresh .shots figcaption{color:var(--dim)}
+.fresh .shots b{color:var(--chalk)}
+.fresh .shots figure{min-width:0}
+.fresh .shots,.fresh .cards.pair{grid-template-columns:repeat(auto-fit,minmax(min(100%,460px),1fr))}
+.fresh .shots{margin-top:28px;gap:26px}
+.fresh .all{margin-top:30px;font-size:18px}
+.fresh .all a{color:var(--lamp)}
